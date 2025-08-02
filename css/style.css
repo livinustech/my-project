@@ -1,0 +1,39 @@
+#booking {
+    background-image: url("../homepage-images/reservation-bg.webp");
+    background-position: bottom;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.7);
+    background-blend-mode: darken;
+
+}
+
+#product {
+    background-image: url("../aboutpage-images/about_counts.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.7);
+    background-blend-mode: darken;
+
+}
+
+#galary {
+    background-image: url("../aboutpage-images/image2.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-color: rgba(0, 0, 0, 0.7);
+    background-blend-mode:lighten;
+
+}
+
+#reserved {
+    background-image: url("../gallerypage-images/Reserved..png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.7);
+    background-blend-mode: lighten;
+
+}
